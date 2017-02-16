@@ -105,6 +105,7 @@ UriEncode(Resource) [?UriEncode(Name1)=UriEncode(Value1)&UriEncode(Name2)&UriEnc
 
 ### Example: PutObject
 The examples in this and following sections use the (non-working) credentials in the following table.
+
 | AccessKeyId | AccessKeySecret |
 |-------------|-----------------|
 | 44CF9590006BF252F707 | OtxrzxIsfpFjA7SwPzILwy8Bw21TLhquhboDYROV |
