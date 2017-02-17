@@ -1,3 +1,19 @@
+Table Of Contents
+=================
+  * [OSS Signature Version 2](#oss-signature-version-2)
+    * [Constructing an Authorization Header](#constructing-an-authorization-header)
+      * [Calculating a Signature](#calculating-a-signature)
+      * [Constructing CanonicalizedOSSHeaders](#constructing-canonicalizedossheaders)
+      * [Constructing AdditionalHeaders](#constructing-additionalheaders)
+      * [Constructing CanonicalizedResource](#constructing-canonicalizedresource)
+      * [Example: PutObject](#example-putobject)
+      * [Example: GetObject with Additional Headers](#example-getobject-with-additional-headers)
+    * [Constructing a Presigned URL](#constructing-a-presigned-url)
+      * [Example: Generating a Private Download URL](#example-generating-a-private-download-url)
+      * [Example: Generating a Private Download URL with Extra Query Parameters](#example-generating-a-private-download-url-with-extra-query-parameters)
+    * [Constructing a Signature for PostObject Request](#constructing-a-signature-for-postobject-request)
+      * [Example: PostObject](#example-postobject)
+      
 # OSS Signature Version 2
 
 Compared with the previous signature version, OSS Signature version 2 has the following improvements: 
@@ -234,7 +250,7 @@ Other differences are
 - The value of `x-oss-signature-version` must be `OSS2`. If this parameter is not present, OSS will use Signature Version 1 to verify the request.
 - The value of `x-oss-expires` is verified before signature verification.
 
-### Example: Generating a private download URL
+### Example: Generating a Private Download URL
 Same AccessKeyId and AccessKeySecret in above examples are used in follow examples. A presigned URL will be constructed, with which a user can download the object before UNIX time 1487152431, i.e. Wed, 15 Feb 2017 09:53:51 GMT. StringToSign is
 ```
 GET
@@ -255,7 +271,7 @@ GET             # VERB, a.k.a. HTTP method
 %2Foss-example%2Fnelson?x-oss-access-key-id=44CF9590006BF252F707&x-oss-expires=1487152431&x-oss-signature-version=OSS2
 ```
 
-### Example: Generating a private download URL with extra query parameters
+### Example: Generating a Private Download URL with Extra Query Parameters
 In Signature Version 2, query string parameters that are not meaningful to OSS are included in signature calculation too. Below is an example for this. The resulted URL is (add extra new lines for readability)
 ```
 http://oss-example.oss-cn-hangzhou.aliyuncs.com/nelson?
