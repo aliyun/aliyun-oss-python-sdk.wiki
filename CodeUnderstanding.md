@@ -42,6 +42,7 @@ Class Request and Response are abstractions for HTTP requests and responses. Cla
 | headers | CaseInsensitiveDict | headers represents HTTP headers. It maps header names to values. |
 
 Class Response's data members are
+
 | Member Name | type | Description |
 |-------------|------|-------------|
 | status | int | HTTP status code, e.g. 200, 403 |
@@ -49,6 +50,7 @@ Class Response's data members are
 
 ## Authorization Classes [oss2/auth.py]
 To support various authorization algorithms and schemes, Python SDK delegates authorization to so called auth-classes. Below is a list of such classes:
+
 | Class Name | Description |
 |------------|-------------|
 | AnonymousAuth | Do not add authorization information to requests. |
